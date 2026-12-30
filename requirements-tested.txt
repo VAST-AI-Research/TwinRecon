@@ -1,0 +1,13 @@
+# Constraints for userland packages exercised in the existing validation runtime.
+# Prepare a compatible CUDA PyTorch first; this file does not install NVIDIA's
+# custom torch build. Use: python -m pip install -c requirements-tested.txt -e .
+diffusers==0.33.1
+transformers==5.3.0
+einops==0.8.1
+numpy==1.26.4
+Pillow==11.1.0
+opencv-python==4.11.0.86
+trimesh==4.10.0
+scikit-image==0.25.2
+safetensors==0.5.3
+huggingface-hub==1.13.0

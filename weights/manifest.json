@@ -1,0 +1,49 @@
+{
+  "format_version": 1,
+  "files": {
+    "twin/model.safetensors": {
+      "sha256": "f8178af26224c053476e33d960bceb9ec4e6ba66a340c84002b8e97407e01ad0",
+      "size": 8841308264
+    },
+    "dinov3/model.safetensors": {
+      "sha256": "3e1d4d18b9bfa9f28fad8e9de6a783f1313532d3460efa4cd0b12521d81d1a4d",
+      "size": 3362432800
+    },
+    "dinov3/config.json": {
+      "sha256": "35770e98e425c9383534bcbfa7f3b7a3cb1d943f6d26a37d7d19fea0735eab57",
+      "size": 744
+    },
+    "dinov3/preprocessor_config.json": {
+      "sha256": "960c41d1f3a7778b936365769a2d90550b318a6c0a53a0296957adacfe5e0dd7",
+      "size": 585
+    },
+    "dinov3/LICENSE.md": {
+      "size": 7503,
+      "sha256": "25d122eb8f5b880fd23c736fb6ea8018ee45c12237e00b8a86d14c653904999e"
+    },
+    "shape_decoder/model.safetensors": {
+      "sha256": "e7676c14553fa8b7484d8b8acf5ce2cf31764fcbdbd8ecaf0ad0088303e1994a",
+      "size": 856751884
+    },
+    "shape_decoder/config.json": {
+      "sha256": "5597be5d45dd5bb9344b84d7d46d1345637a07d8c308e9c490e6c15371d4701b",
+      "size": 202
+    },
+    "dinov3/README.md": {
+      "size": 14528,
+      "sha256": "c5b22ecac789a9c2de7c3115b975f9b00351f68a141d5de175fdfd5c2858b99e"
+    },
+    "vggt/adapter_config.json": {
+      "size": 10608,
+      "sha256": "181ac4656a94e6d617e3d37d1be5f0f96fc5d92fd5877e0761942b27d346f266"
+    },
+    "vggt/adapter_model.safetensors": {
+      "size": 343839472,
+      "sha256": "637d0ceb020bb795aab7f2e9f40aa687509163f13e3188839b3d003fec09686d"
+    },
+    "vggt/base.pt": {
+      "size": 5026874952,
+      "sha256": "d15bf50a8615c8225ed48b51ea5cac673d82442ec0309036df555a053253afe0"
+    }
+  }
+}

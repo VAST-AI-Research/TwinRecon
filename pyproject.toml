@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "twinrecon-inference"
+version = "0.3.0"
+description = "Standalone multi-view geometry, pointmap and camera reconstruction"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = [
+  "torch", "diffusers>=0.33.1", "transformers", "einops", "numpy>=1.26,<2", "Pillow",
+  "opencv-python>=4.11,<4.12", "trimesh", "scikit-image", "safetensors",
+  "huggingface-hub",
+]
+
+[project.scripts]
+twinrecon = "twinrecon.cli:main"
+
+[project.optional-dependencies]
+vggt-unmerged = ["peft>=0.19.1"]
+
+[tool.setuptools]
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md", "licenses/*.txt"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"twinrecon" = ["configs/*.json"]
+"twinrecon._vendor.vggt" = ["LICENSE.txt"]

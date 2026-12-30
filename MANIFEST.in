@@ -1,0 +1,17 @@
+include README.md LICENSE THIRD_PARTY_NOTICES.md
+include infer.py requirements-tested.txt
+recursive-include configs *.json
+include examples/*.png
+include assets/teaser.png assets/overview.png assets/results.jpg
+recursive-include docs *.md
+recursive-include licenses *.txt
+recursive-include src/twinrecon/configs *.json
+recursive-include src/twinrecon/_vendor *.txt
+prune debug
+prune demo
+prune outputs
+prune weights
+prune weights-ready
+prune weights-cache
+include weights/manifest.json
+global-exclude __pycache__ *.py[cod]
