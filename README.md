@@ -25,6 +25,7 @@
 [![Paper](https://img.shields.io/badge/Paper-PDF-B64040)](https://jinjianzhao.github.io/TwinRecon/assets/papers/TwinRecon.pdf)
 [![arXiv](https://img.shields.io/badge/arXiv-2612.50274-b31b1b)](https://arxiv.org/abs/2612.50274)
 [![alphaXiv Discussion](https://img.shields.io/badge/alphaXiv-Discussion-59636e)](https://www.alphaxiv.org/abs/2612.50274)
+[![Hugging Face Paper](https://img.shields.io/badge/Hugging_Face-Paper-237441?logo=huggingface)](https://huggingface.co/papers/2612.50274)
 [![Models](https://img.shields.io/badge/Models-Hugging_Face-C79C37)](https://huggingface.co/Jian0000/TwinRecon)
 [![Code](https://img.shields.io/badge/Code-GitHub-24292E?logo=github)](https://github.com/VAST-AI-Research/TwinRecon)
 
